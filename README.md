@@ -1,6 +1,16 @@
 # genai-pyenv
 gerenciamento de versões Python
 
+## PYENV instalação
+### [pyenv](https://github.com/pyenv/pyenv)
+1. Instalação automática (recomendada)
+   > curl -fsSL https://pyenv.run | bash
+
+2. Adicionar os comandos para o ~./bashrc
+   > echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+   > echo '[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+   > echo 'eval "$(pyenv init - bash)"' >> ~/.bashrc
+
 ## Listar versões disponíveis para instalar
 > pyenv install --list
 
