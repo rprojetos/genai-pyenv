@@ -8,7 +8,9 @@ gerenciamento de versões Python
 
 2. Adicionar os comandos para o ~./bashrc
    > echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+   
    > echo '[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+   
    > echo 'eval "$(pyenv init - bash)"' >> ~/.bashrc
 
 ## Listar versões disponíveis para instalar
