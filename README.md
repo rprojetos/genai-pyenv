@@ -3,10 +3,17 @@ gerenciamento de versões Python
 
 ## PYENV instalação
 ### [pyenv](https://github.com/pyenv/pyenv)
-1. Instalação automática (recomendada)
+1. Dependências:
+   > sudo apt update
+   > sudo apt install -y make build-essential libssl-dev zlib1g-dev \
+libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm \
+libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev \
+libffi-dev liblzma-dev
+   
+2. Instalação automática (recomendada)
    > curl -fsSL https://pyenv.run | bash
 
-2. Adicionar os comandos para o ~./bashrc
+3. Adicionar os comandos para o ~./bashrc
    > echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
    
    > echo '[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
@@ -27,7 +34,7 @@ gerenciamento de versões Python
 
 > pyenv local 3.12.7
 
-## Ver a versão atualmente ativa do pyenv
+## Ver versões existentes e qual versão esta atualmente ativa no pyenv
 > pyenv version
 
 ## Alternar rapidamente
