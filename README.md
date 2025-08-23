@@ -50,3 +50,16 @@ libffi-dev liblzma-dev
 ## Alternar rapidamente
 Isso muda apenas para a sessão atual do terminal.
 > pyenv shell 3.10.13
+
+
+## Comandos úteis para o Pyenv
+- pyenv install --list: ou pyenv install -l: Exibe todas as versões de Python disponíveis para download. 
+- pyenv install <versão_do_python>: Instala uma versão específica do Python. 
+- pyenv versions: Mostra todas as versões de Python instaladas no seu sistema e indica qual delas está em uso com um asterisco *. 
+- pyenv global <versão_do_python>: Define uma versão padrão de Python para todo o sistema. 
+- pyenv local <versão_do_python>: Define uma versão de Python para um projeto específico dentro de um diretório. 
+- pyenv shell <versão_do_python>: Define a versão de Python apenas para a sessão atual do seu terminal. 
+- pyenv uninstall <versão_do_python>: Remove uma versão específica do Python. 
+- pyenv update: Atualiza a base de dados de versões de Python disponíveis para instalação. 
+
+
