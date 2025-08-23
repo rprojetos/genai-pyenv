@@ -6,20 +6,29 @@ gerenciamento de versões Python
 1. Dependências:
    > sudo apt update
    
-   > sudo apt install -y make build-essential libssl-dev zlib1g-dev \
+```shell
+sudo apt install -y make build-essential libssl-dev zlib1g-dev \
 libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm \
 libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev \
 libffi-dev liblzma-dev
+``
    
 2. Instalação automática (recomendada)
    > curl -fsSL https://pyenv.run | bash
 
-3. Adicionar os comandos para o ~./bashrc
+3.1 Adicionar os comandos para o ~./bashrc
    > echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
    
    > echo '[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
    
    > echo 'eval "$(pyenv init - bash)"' >> ~/.bashrc
+
+3.2 Adicionar os comandos para o ~./zshrc
+   > echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+   
+   > echo '[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+   
+   > echo 'eval "$(pyenv init - bash)"' >> ~/.zshrc
 
 ## Listar versões disponíveis para instalar
 > pyenv install --list
