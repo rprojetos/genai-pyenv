@@ -45,7 +45,7 @@ libffi-dev liblzma-dev
 > pyenv local 3.12.7
 
 ## Ver versões existentes e qual versão esta atualmente ativa no pyenv
-> pyenv version
+> pyenv versions
 
 ## Alternar rapidamente
 Isso muda apenas para a sessão atual do terminal.
